@@ -25,11 +25,13 @@ $env:ANTHROPIC_MODEL = "claude-sonnet-5-5"
 claude
 ```
 
+Mit den Variablen allein zeigt Claude Code beim Start die Modellkatalog-Meldung. Den Block `modelPicker` aus Weg B legen Sie dafür zusätzlich in die `settings.json`.
+
 Eine fertige Vorlage liegt in [examples/gateway.env.example](examples/gateway.env.example). Laden Sie sie mit `source`, nachdem Sie eine Kopie ohne `.example` mit Ihrem Key angelegt haben. Die Datei `.env` steht in der `.gitignore` dieses Repositories.
 
 ## B. Benutzerdatei `~/.claude/settings.json`
 
-Der Block `env` setzt die Variablen für jede Sitzung. Vorlage: [examples/claude-settings.json](examples/claude-settings.json).
+Der Block `env` setzt die Variablen für jede Sitzung. Der Block `modelPicker` trägt die Gateway-Modelle in die Auswahl (`/model`) ein und sorgt dafür, dass Claude Code sie kennt. Vorlage: [examples/claude-settings.json](examples/claude-settings.json).
 
 ```json
 {
@@ -40,9 +42,18 @@ Der Block `env` setzt die Variablen für jede Sitzung. Vorlage: [examples/claude
     "ANTHROPIC_DEFAULT_SONNET_MODEL": "claude-sonnet-5-5",
     "ANTHROPIC_DEFAULT_OPUS_MODEL": "claude-opus-5-5",
     "ANTHROPIC_DEFAULT_HAIKU_MODEL": "claude-haiku-5-5"
+  },
+  "modelPicker": {
+    "options": [
+      { "model": "claude-sonnet-5-5", "label": "Sonnet 5.5 (F&M Gateway)", "behavesAs": "claude-sonnet-4-6" },
+      { "model": "claude-opus-5-5", "label": "Opus 5.5 (F&M Gateway)" },
+      { "model": "claude-haiku-5-5", "label": "Haiku 5.5 (F&M Gateway)", "behavesAs": "claude-haiku-4-5" }
+    ]
   }
 }
 ```
+
+`behavesAs` sagt Claude Code, welchem bekannten Modell sich ein Gateway-Modell gleich verhält. Ohne diese Zuordnung zeigt Claude Code bei jedem Start die Meldung „isn't described by this version's model catalog“, siehe [Fehlerbehebung](fehlerbehebung.md). An das Gateway geht weiterhin die eingetragene Modell-ID.
 
 Legen Sie den Key nur in die Benutzerdatei im Home-Verzeichnis. In `.claude/settings.json` eines Projekts würde er mit dem Repository weitergegeben.
 
@@ -64,13 +75,13 @@ Gateway-Variablen haben Vorrang vor einem gespeicherten Login. Für eine Sitzung
 unset ANTHROPIC_BASE_URL ANTHROPIC_AUTH_TOKEN ANTHROPIC_MODEL
 ```
 
-Bei Weg B löschen Sie den `env`-Block oder trennen die Dateien über die Umgebungsvariable `CLAUDE_CONFIG_DIR`, zum Beispiel:
+Bei Weg B löschen Sie die Blöcke `env` und `modelPicker` oder trennen die Dateien über die Umgebungsvariable `CLAUDE_CONFIG_DIR`, zum Beispiel:
 
 ```sh
 alias claude-gw='CLAUDE_CONFIG_DIR=$HOME/.claude-gateway claude'
 ```
 
-In `~/.claude-gateway/settings.json` steht dann die Gateway-Konfiguration, in `~/.claude` bleibt das Abo unberührt.
+In `~/.claude-gateway/settings.json` steht dann die Gateway-Konfiguration einschließlich `modelPicker`, in `~/.claude` bleibt das Abo unberührt. Die Modellauswahl gilt sonst auch für ein Abo und würde dort die Auswahl ersetzen.
 
 ## Prüfen
 

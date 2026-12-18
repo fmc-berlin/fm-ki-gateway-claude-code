@@ -32,6 +32,8 @@ Claude Code nutzt die Haiku-Stufe für kleine Hilfsaufgaben. Ist Haiku für Ihre
 
 ## Gemini als zusätzliche Auswahl
 
+Wenn Sie den Block `modelPicker` aus der [Kommandozeilen-Anleitung](cli.md) nutzen, tragen Sie Gemini dort als weitere Zeile ein, etwa `{ "model": "gemini-4-argon", "label": "Gemini 4 Argon (F&M Gateway)", "behavesAs": "claude-sonnet-4-6" }`. Ohne `modelPicker` gilt Folgendes:
+
 Mit zwei weiteren Variablen erscheint ein Gemini-Modell in `/model`:
 
 ```json

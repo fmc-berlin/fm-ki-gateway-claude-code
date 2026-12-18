@@ -62,13 +62,24 @@ Hinweise:
 | `ANTHROPIC_MODEL` | Standardmodell neuer Sitzungen |
 | `ANTHROPIC_DEFAULT_*_MODEL` | Gateway-Modell hinter den Auswahlpunkten Sonnet, Opus und Haiku |
 
-## 4. Prüfen
+## 4. Modelle in Claude Code bekannt machen
+
+Claude Code kennt die Gateway-Modell-IDs nicht und zeigt sonst bei jedem Start eine Warnung. Eine Datei `settings.json` mit dem Block `modelPicker` behebt das ([examples/claude-modelle.json](examples/claude-modelle.json)).
+
+- **Nur Gateway:** den Inhalt in `~/.claude/settings.json` (Windows: `%USERPROFILE%\.claude\settings.json`) eintragen.
+- **Gateway und Abo nebeneinander:** die Datei in ein eigenes Verzeichnis legen, zum Beispiel `~/.claude-gateway/settings.json`, und im Gateway-Profil eine weitere Variable ergänzen. Verwenden Sie dort den vollständigen Pfad:
+  ```json
+  { "name": "CLAUDE_CONFIG_DIR", "value": "/Users/<Name>/.claude-gateway" }
+  ```
+  Das Abo-Profil bleibt dann unberührt, weil `~/.claude` nicht verändert wird.
+
+## 5. Prüfen
 
 1. Neue Unterhaltung starten und `Antworte nur mit: ok` senden.
 2. Mit `/status` die **Anthropic base URL** ansehen. Sie muss `https://gw.ai-ws.de` zeigen.
 3. Mit `/model` Sonnet, Opus oder Haiku wählen und je eine Antwort abwarten.
 
-## 5. Abo-Profil (optional)
+## 6. Abo-Profil (optional)
 
 Zweites leeres Profil `Claude Abo` anlegen, Erweiterung installieren und in den Benutzereinstellungen eintragen:
 
@@ -82,6 +93,6 @@ Zweites leeres Profil `Claude Abo` anlegen, Erweiterung installieren und in den 
 
 Danach in Claude Code **Claude.ai Subscription** wählen und im Browser anmelden. Beginnen Sie nach dem Wechsel eine neue Unterhaltung, sonst kann noch ein Gateway-Modellname in der Auswahl stehen.
 
-## 6. Zwischen den Profilen wechseln
+## 7. Zwischen den Profilen wechseln
 
 Befehlspalette, **Profiles: Switch Profile**, Profil wählen, neue Unterhaltung beginnen. Falls noch die alte Verbindung erscheint, hilft **Developer: Reload Window**. VS Code merkt sich das Profil je Projekt. Prüfen Sie deshalb beim Öffnen eines Projekts, welches Profil aktiv ist.

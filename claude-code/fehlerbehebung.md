@@ -16,7 +16,14 @@
 
 ## Meldung „isn't described by this version's model catalog“
 
-Neuere Claude-Code-Versionen kennen die Gateway-ID `claude-sonnet-5-5` nicht in ihrem Modellkatalog und warnen. Claude Code rechnet dann mit einem Kontextfenster von 200k Token. Die Warnung nennt zwei Auswege: Claude Code aktualisieren, oder die Variable `CLAUDE_CODE_DISABLE_UNKNOWN_MODEL_WINDOW_ENFORCEMENT=1` setzen.
+Claude Code kennt die Gateway-ID `claude-sonnet-5-5` oder `claude-haiku-5-5` nicht in seinem Modellkatalog und warnt. Es rechnet dann mit einem Kontextfenster von 200k Token. Die Antworten sind davon nicht betroffen.
+
+Abhilfe: den Block `modelPicker` mit `behavesAs` in die `settings.json` aufnehmen, siehe [Kommandozeile, Weg B](cli.md) und [VS Code](vscode.md). Danach erscheint die Meldung nicht mehr, und die Modelle stehen mit Namen in der Auswahl.
+
+Andere Wege:
+
+- Claude Code aktualisieren. Neuere Versionen kennen mehr Modelle.
+- `CLAUDE_CODE_DISABLE_UNKNOWN_MODEL_WINDOW_ENFORCEMENT=1` setzen. Das kürzt die Meldung, entfernt sie aber nicht ganz.
 
 ## Schrittweise eingrenzen
 
