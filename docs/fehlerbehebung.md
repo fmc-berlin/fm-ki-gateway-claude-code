@@ -5,6 +5,7 @@
 | `401`, „Der API-Schlüssel fehlt oder ist ungültig“ | Key fehlt, falsch kopiert oder abgelaufen | Key neu eintragen, auf Leerzeichen und Zeilenumbrüche achten, bei F&M einen neuen anfragen |
 | `403` zu einem Modell | Der Key darf dieses Modell nicht nutzen | Anderes Modell wählen oder bei F&M die Freigabe anfragen |
 | `404` oder `405` | Base-URL mit `/v1` am Ende oder Tippfehler | `https://gw.ai-ws.de` ohne `/v1` eintragen |
+| `422`, „Nutzungsbudget aufgebraucht“ | Das Budget Ihres Keys oder Teams ist verbraucht | Bei F&M nach Budget fragen. Eine einzelne Claude-Code-Anfrage kann mehrere Cent kosten |
 | `429` | Anfragelimit oder Monatsbudget erreicht | Kurz warten, sonst bei F&M nach dem Budget fragen |
 | `400` mit Hinweis auf einen Parameter | Das Modell unterstützt eine Funktion nicht (häufig bei Gemini) | Auf ein Claude-Modell wechseln |
 | `5xx` oder Zeitüberschreitung | Störung beim Modellanbieter oder im Gateway | Nach einer Minute wiederholen, anhaltend an F&M melden |
@@ -12,6 +13,10 @@
 | `/status` zeigt `api.anthropic.com` | Gateway-Variablen nicht aktiv | Einstellungen im richtigen Profil prüfen, VS Code neu laden |
 | Im Abo-Profil erscheint ein Gateway-Modell | Alte Sitzung oder gemeinsame Claude-Einstellungen | Neue Unterhaltung, dann ein Claude-Modell mit `/model` wählen |
 | `ERR_NETWORK` oder Zertifikatsfehler | Firmenproxy greift TLS ab | Zertifikat des Proxys über `NODE_EXTRA_CA_CERTS` hinterlegen |
+
+## Meldung „isn't described by this version's model catalog“
+
+Neuere Claude-Code-Versionen kennen die Gateway-ID `claude-sonnet-5-5` nicht in ihrem Modellkatalog und warnen. Claude Code rechnet dann mit einem Kontextfenster von 200k Token. Die Warnung nennt zwei Auswege: Claude Code aktualisieren, oder die Variable `CLAUDE_CODE_DISABLE_UNKNOWN_MODEL_WINDOW_ENFORCEMENT=1` setzen.
 
 ## Schrittweise eingrenzen
 
