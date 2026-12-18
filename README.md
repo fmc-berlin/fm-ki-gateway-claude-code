@@ -42,7 +42,7 @@ Diese Anleitung zeigt, wie Sie Claude Code (VS Code-Erweiterung und Kommandozeil
 Am 18.12.2026 mit einem Test-Key gegen `https://gw.ai-ws.de`:
 
 - `scripts/pruefen.sh`: Gesundheitsprüfung, Schlüssel und Modellliste in Ordnung. `claude-sonnet-5-5`, `claude-opus-5-5`, `claude-haiku-5-5` und `gemini-4-argon` antworten über `/v1/messages`.
-- Claude Code 2.1.280 (`claude -p`) erreicht das Gateway mit den Variablen aus dieser Anleitung. Der Test endete wegen des Test-Budgets mit Fehler 422, nicht mit einer Antwort. Einen vollständigen Lauf haben wir noch nicht bestätigt.
+- Claude Code 2.1.280 (`claude -p`) mit den Variablen aus dieser Anleitung: Antwort „ok“ mit `claude-haiku-5-5` und mit `claude-sonnet-5-5`. Claude Code meldet dabei, dass es die Modell-IDs nicht im eigenen Katalog kennt, siehe [Fehlerbehebung](docs/fehlerbehebung.md). Das hat die Antwort nicht verhindert.
 
 Claude Code sendet je Anfrage einen großen Systemprompt mit Werkzeugbeschreibungen. Planen Sie für Ihren Key deshalb ein Budget ein, das über wenige Cent hinausgeht.
 
