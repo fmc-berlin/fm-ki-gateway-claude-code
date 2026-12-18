@@ -1,0 +1,10 @@
+# Auszug für ~/.codex/config.toml (oder eine Profildatei, siehe codex/cli.md)
+model = "claude-sonnet-5-5"
+model_provider = "fm_gateway"
+web_search = "disabled"
+
+[model_providers.fm_gateway]
+name = "F&M KI-Gateway"
+base_url = "https://gw.ai-ws.de/v1"
+env_key = "FM_GATEWAY_KEY"
+wire_api = "responses"

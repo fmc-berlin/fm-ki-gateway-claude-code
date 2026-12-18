@@ -25,11 +25,11 @@ $env:ANTHROPIC_MODEL = "claude-sonnet-5-5"
 claude
 ```
 
-Eine fertige Vorlage liegt in [examples/gateway.env.example](../examples/gateway.env.example). Laden Sie sie mit `source`, nachdem Sie eine Kopie ohne `.example` mit Ihrem Key angelegt haben. Die Datei `.env` steht in der `.gitignore` dieses Repositories.
+Eine fertige Vorlage liegt in [examples/gateway.env.example](examples/gateway.env.example). Laden Sie sie mit `source`, nachdem Sie eine Kopie ohne `.example` mit Ihrem Key angelegt haben. Die Datei `.env` steht in der `.gitignore` dieses Repositories.
 
 ## B. Benutzerdatei `~/.claude/settings.json`
 
-Der Block `env` setzt die Variablen für jede Sitzung. Vorlage: [examples/claude-settings.json](../examples/claude-settings.json).
+Der Block `env` setzt die Variablen für jede Sitzung. Vorlage: [examples/claude-settings.json](examples/claude-settings.json).
 
 ```json
 {

@@ -28,7 +28,7 @@ Erweiterungen öffnen (Windows und Linux `Strg+Shift+X`, macOS `⌘+Shift+X`), *
 
 1. Befehlspalette öffnen (`Strg+Shift+P` bzw. `⌘+Shift+P`).
 2. **Preferences: Open User Settings (JSON)** ausführen.
-3. Den Inhalt durch [examples/vscode-settings.gateway.json](../examples/vscode-settings.gateway.json) ersetzen und `DEIN-VIRTUAL-KEY` austauschen.
+3. Den Inhalt durch [examples/vscode-settings.gateway.json](examples/vscode-settings.gateway.json) ersetzen und `DEIN-VIRTUAL-KEY` austauschen.
 4. Speichern und **Developer: Reload Window** ausführen.
 
 ```json
