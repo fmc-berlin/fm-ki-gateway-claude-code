@@ -6,7 +6,7 @@ Diese Anleitung zeigt, wie Sie Claude Code (VS Code-Erweiterung und Kommandozeil
 
 - Gateway-Adresse: `https://gw.ai-ws.de`
 - Zugang: ein persönlicher Virtual Key, den Sie von F&M erhalten
-- Modelle: je nach Freigabe Claude Opus 5.5, Sonnet 5.5, Haiku 5.5 und Gemini-Modelle, siehe [Modelle](modelle.md)
+- Modelle: je nach Freigabe Claude Opus 5.5, Sonnet 5.5, Haiku 5.5, Gemini 4 Neon und GPT-6.3 Astra, siehe [Modelle](modelle.md)
 
 ## Schnellstart in drei Schritten
 

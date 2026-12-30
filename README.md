@@ -16,7 +16,7 @@ Diese Anleitungen zeigen, wie Sie Coding-Assistenten über das KI-Gateway von F&
 ## Gemeinsam für beide
 
 - Zugang: ein persönlicher Virtual Key, den Sie von F&M erhalten. Er gilt für beide Werkzeuge.
-- Modelle: je nach Freigabe Claude Opus 5.5, Sonnet 5.5, Haiku 5.5 und Gemini-Modelle, siehe [Modelle](claude-code/modelle.md).
+- Modelle: je nach Freigabe Claude Opus 5.5, Sonnet 5.5, Haiku 5.5, Gemini 4 Neon und GPT-6.3 Astra, siehe [Modelle](claude-code/modelle.md).
 - Verbindung und Key prüfen:
   ```sh
   export FM_GATEWAY_KEY="<Ihr-Virtual-Key>"
