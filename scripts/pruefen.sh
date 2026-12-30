@@ -4,7 +4,7 @@
 set -u
 BASE="${FM_GATEWAY_URL:-https://gw.ai-ws.de}"
 MODELS=("$@")
-[ ${#MODELS[@]} -eq 0 ] && MODELS=(claude-sonnet-5-5 claude-opus-5-5 claude-haiku-5-5)
+[ ${#MODELS[@]} -eq 0 ] && MODELS=(claude-sonnet-5-6 claude-opus-5-5 claude-haiku-5-5)
 ok=0; fail=0
 
 echo "Gateway: $BASE"

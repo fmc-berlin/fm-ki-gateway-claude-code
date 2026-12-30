@@ -11,7 +11,7 @@ curl -s https://gw.ai-ws.de/v1/messages \
   -H "Authorization: Bearer $FM_GATEWAY_KEY" \
   -H "content-type: application/json" \
   -H "anthropic-version: 2023-06-01" \
-  -d '{"model":"claude-sonnet-5-5","max_tokens":64,
+  -d '{"model":"claude-sonnet-5-6","max_tokens":64,
        "messages":[{"role":"user","content":"Antworte nur mit: ok"}]}'
 ```
 
@@ -23,7 +23,7 @@ Für Werkzeuge, die den OpenAI-Standard sprechen:
 curl -s https://gw.ai-ws.de/v1/chat/completions \
   -H "Authorization: Bearer $FM_GATEWAY_KEY" \
   -H "content-type: application/json" \
-  -d '{"model":"claude-sonnet-5-5","max_tokens":64,
+  -d '{"model":"claude-sonnet-5-6","max_tokens":64,
        "messages":[{"role":"user","content":"Antworte nur mit: ok"}]}'
 ```
 

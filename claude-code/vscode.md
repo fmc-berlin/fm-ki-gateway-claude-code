@@ -38,15 +38,17 @@ Erweiterungen öffnen (Windows und Linux `Strg+Shift+X`, macOS `⌘+Shift+X`), *
   "claudeCode.environmentVariables": [
     { "name": "ANTHROPIC_BASE_URL", "value": "https://gw.ai-ws.de" },
     { "name": "ANTHROPIC_AUTH_TOKEN", "value": "DEIN-VIRTUAL-KEY" },
-    { "name": "ANTHROPIC_MODEL", "value": "claude-sonnet-5-5" },
-    { "name": "ANTHROPIC_DEFAULT_SONNET_MODEL", "value": "claude-sonnet-5-5" },
+    { "name": "ANTHROPIC_MODEL", "value": "claude-sonnet-5-6" },
+    { "name": "ANTHROPIC_DEFAULT_SONNET_MODEL", "value": "claude-sonnet-5-6" },
     { "name": "ANTHROPIC_DEFAULT_OPUS_MODEL", "value": "claude-opus-5-5" },
     { "name": "ANTHROPIC_DEFAULT_HAIKU_MODEL", "value": "claude-haiku-5-5" }
   ]
 }
 ```
 
-Wenn Ihr Key Gemini-Modelle nutzen darf, können Sie eine zusätzliche Auswahl ergänzen, siehe [Modelle](modelle.md#gemini-als-zusätzliche-auswahl).
+Die Modelle in der Vorlage sind Beispiele. Tragen Sie nur IDs ein, die für Ihren Key freigegeben sind, siehe [Welche Modelle hat Ihr Key?](../README.md#welche-modelle-hat-ihr-key).
+
+Darf Ihr Key auch Gemini 4 Neon oder GPT-6.3 Astra nutzen, können Sie die Auswahl erweitern, siehe [Modelle](modelle.md#neon-und-astra-als-zusätzliche-auswahl).
 
 Hinweise:
 

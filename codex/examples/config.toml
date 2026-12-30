@@ -1,5 +1,5 @@
 # Auszug für ~/.codex/config.toml (oder eine Profildatei, siehe codex/cli.md)
-model = "claude-sonnet-5-5"
+model = "claude-sonnet-5-6"
 model_provider = "fm_gateway"
 web_search = "disabled"
 

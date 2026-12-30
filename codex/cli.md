@@ -62,5 +62,5 @@ Ohne Codex prüft [scripts/pruefen.sh](../scripts/pruefen.sh) Schlüssel und Mod
 ```sh
 curl -s https://gw.ai-ws.de/v1/responses \
   -H "Authorization: Bearer $FM_GATEWAY_KEY" -H "content-type: application/json" \
-  -d '{"model":"claude-sonnet-5-5","input":"Antworte nur mit: ok","max_output_tokens":32}'
+  -d '{"model":"claude-sonnet-5-6","input":"Antworte nur mit: ok","max_output_tokens":32}'
 ```

@@ -9,8 +9,8 @@ macOS und Linux (zsh oder bash):
 ```sh
 export ANTHROPIC_BASE_URL="https://gw.ai-ws.de"
 export ANTHROPIC_AUTH_TOKEN="<Ihr-Virtual-Key>"
-export ANTHROPIC_MODEL="claude-sonnet-5-5"
-export ANTHROPIC_DEFAULT_SONNET_MODEL="claude-sonnet-5-5"
+export ANTHROPIC_MODEL="claude-sonnet-5-6"
+export ANTHROPIC_DEFAULT_SONNET_MODEL="claude-sonnet-5-6"
 export ANTHROPIC_DEFAULT_OPUS_MODEL="claude-opus-5-5"
 export ANTHROPIC_DEFAULT_HAIKU_MODEL="claude-haiku-5-5"
 claude
@@ -21,7 +21,7 @@ Windows PowerShell:
 ```powershell
 $env:ANTHROPIC_BASE_URL = "https://gw.ai-ws.de"
 $env:ANTHROPIC_AUTH_TOKEN = "<Ihr-Virtual-Key>"
-$env:ANTHROPIC_MODEL = "claude-sonnet-5-5"
+$env:ANTHROPIC_MODEL = "claude-sonnet-5-6"
 claude
 ```
 
@@ -38,20 +38,22 @@ Der Block `env` setzt die Variablen für jede Sitzung. Der Block `modelPicker` t
   "env": {
     "ANTHROPIC_BASE_URL": "https://gw.ai-ws.de",
     "ANTHROPIC_AUTH_TOKEN": "DEIN-VIRTUAL-KEY",
-    "ANTHROPIC_MODEL": "claude-sonnet-5-5",
-    "ANTHROPIC_DEFAULT_SONNET_MODEL": "claude-sonnet-5-5",
+    "ANTHROPIC_MODEL": "claude-sonnet-5-6",
+    "ANTHROPIC_DEFAULT_SONNET_MODEL": "claude-sonnet-5-6",
     "ANTHROPIC_DEFAULT_OPUS_MODEL": "claude-opus-5-5",
     "ANTHROPIC_DEFAULT_HAIKU_MODEL": "claude-haiku-5-5"
   },
   "modelPicker": {
     "options": [
-      { "model": "claude-sonnet-5-5", "label": "Sonnet 5.5 (F&M Gateway)", "behavesAs": "claude-sonnet-4-6" },
+      { "model": "claude-sonnet-5-6", "label": "Sonnet 5.6 (F&M Gateway)", "behavesAs": "claude-sonnet-4-6" },
       { "model": "claude-opus-5-5", "label": "Opus 5.5 (F&M Gateway)" },
       { "model": "claude-haiku-5-5", "label": "Haiku 5.5 (F&M Gateway)", "behavesAs": "claude-haiku-4-5" }
     ]
   }
 }
 ```
+
+Die Modelle in der Vorlage sind Beispiele. Tragen Sie nur IDs ein, die für Ihren Key freigegeben sind, siehe [Welche Modelle hat Ihr Key?](../README.md#welche-modelle-hat-ihr-key).
 
 `behavesAs` sagt Claude Code, welchem bekannten Modell sich ein Gateway-Modell gleich verhält. Ohne diese Zuordnung zeigt Claude Code bei jedem Start die Meldung „isn't described by this version's model catalog“, siehe [Fehlerbehebung](fehlerbehebung.md). An das Gateway geht weiterhin die eingetragene Modell-ID.
 

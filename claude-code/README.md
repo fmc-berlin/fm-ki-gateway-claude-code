@@ -6,7 +6,7 @@ Diese Anleitung zeigt, wie Sie Claude Code (VS Code-Erweiterung und Kommandozeil
 
 - Gateway-Adresse: `https://gw.ai-ws.de`
 - Zugang: ein persönlicher Virtual Key, den Sie von F&M erhalten
-- Modelle: je nach Freigabe Claude Opus 5.5, Sonnet 5.5, Haiku 5.5, Gemini 4 Neon und GPT-6.3 Astra, siehe [Modelle](modelle.md)
+- Modelle: je nach Freigabe Claude Opus 5.5, Sonnet 5.6, Haiku 5.5, Gemini 4 Neon und GPT-6.3 Astra, siehe [Modelle](modelle.md)
 
 ## Schnellstart in drei Schritten
 
@@ -37,12 +37,12 @@ Diese Anleitung zeigt, wie Sie Claude Code (VS Code-Erweiterung und Kommandozeil
 - Claude Code sendet je Anfrage einen großen Systemprompt mit Werkzeugbeschreibungen. Ein Key mit nur wenigen Cent Budget reicht dafür nicht. Das Budget wird vor dem Aufruf geprüft, eine einzelne große Anfrage kann es überschreiten.
 - Die Base-URL lautet `https://gw.ai-ws.de` und hat kein `/v1` am Ende. Claude Code ergänzt den Pfad selbst.
 - Der Virtual Key gehört nur in Ihre lokalen Benutzereinstellungen oder eine Umgebungsvariable, nicht in ein Repository und nicht in eine Projektdatei.
-- Welche Modelle ein Key nutzen darf, legt F&M je Kunde fest. Ein Modell, das in der Auswahl erscheint, muss deshalb nicht freigegeben sein. Erst eine Antwort zeigt es.
+- Welche Modelle ein Key nutzen darf, legt F&M je Kunde fest. Ein Modell, das in der Auswahl erscheint, muss deshalb nicht freigegeben sein. Prüfen Sie das vor dem Einrichten, auch wenn ein KI-Agent die Einrichtung übernimmt, siehe [Welche Modelle hat Ihr Key?](../README.md#welche-modelle-hat-ihr-key).
 - Für den Kunden-Zugang gilt das Gateway `gw.ai-ws.de`. Interne Gateways anderer Umgebungen sind nicht Teil dieser Anleitung.
 
 ## Stand
 
-Geschrieben für Claude Code mit Modellen der Reihe 5.5 (Stand Dezember 2026). Modellnamen und Freigaben ändern sich. Maßgeblich ist die Liste, die `scripts/pruefen.sh` für Ihren Key ausgibt.
+Geschrieben für Claude Code mit Modellen der Reihen 5.5 und 5.6 (Stand Dezember 2026). Modellnamen und Freigaben ändern sich. Maßgeblich ist die Liste, die `scripts/pruefen.sh` für Ihren Key ausgibt.
 
 ## Weiterführende Dokumentation
 

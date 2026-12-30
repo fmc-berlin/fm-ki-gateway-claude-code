@@ -17,7 +17,7 @@ Diese Anleitung zeigt, wie Sie OpenAI Codex (Kommandozeile und IDE-Erweiterung f
    ```
 2. Anbieter in `~/.codex/config.toml` eintragen ([Vorlage](examples/config.toml)):
    ```toml
-   model = "claude-sonnet-5-5"
+   model = "claude-sonnet-5-6"
    model_provider = "fm_gateway"
    web_search = "disabled"
 
@@ -47,7 +47,7 @@ Diese Anleitung zeigt, wie Sie OpenAI Codex (Kommandozeile und IDE-Erweiterung f
 - Der Key gehört in eine Umgebungsvariable (`env_key`), nicht in die `config.toml` und nicht in ein Repository. Das Feld `experimental_bearer_token` sollten Sie nicht verwenden.
 - `web_search = "disabled"` ist nötig. Codex hängt sonst bei jeder Anfrage das Werkzeug Websuche an, und das lehnt die Richtlinie des Gateways für Claude-Modelle mit Fehler 400 ab.
 - Codex kennt aktuell nur `wire_api = "responses"`. Das Gateway muss also `/v1/responses` anbieten. Bei `gw.ai-ws.de` ist das der Fall.
-- Welche Modelle Ihr Key nutzen darf, legt F&M fest. Erst eine Antwort zeigt, ob ein Modell freigegeben ist.
+- Welche Modelle Ihr Key nutzen darf, legt F&M fest. Prüfen Sie das, bevor Sie `model` setzen, auch wenn ein KI-Agent die Einrichtung übernimmt, siehe [Welche Modelle hat Ihr Key?](../README.md#welche-modelle-hat-ihr-key).
 
 ## Weiterführende Dokumentation
 
